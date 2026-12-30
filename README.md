@@ -1,4 +1,3 @@
-
 # Business Sales Analysis
 
 ## Project Overview
@@ -26,8 +25,9 @@ This project analyzes business sales data using Python and Pandas. It helps iden
 - Highest Revenue: Rs. 450,000
 
 ## Project Files
-- Business_Sales_Analysis.ipynb – Python analysis notebook.
-- Business_Sales_Report.xlsx – Excel sales report.
+- `Business_Sales_Analysis.ipynb` – Python analysis notebook.
+- `Business_Sales_Report (1).xlsx` – Excel sales report.
 
 ## Note
 This project uses sample sales data for learning and demonstration purposes.
+
